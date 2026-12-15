@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="de" data-l="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Erick Prieto · Portfolio</title>
+<meta name="claude:search" content="Zweisprachiges Portfolio (Deutsch und Spanisch) eines Grafikdesigners und Fotografen aus Berlin. Zehn Projekte als große Kapitel mit eigener Farbwelt: Markenidentität, Verpackung, Editorial Design, Plakate, eine Bildbearbeitungs-App und ein Spielprototyp, dazu Lebenslauf und Kontakt. Mit Sprachumschalter DE/ES.">
+<meta name="description" content="Erick Prieto, Grafikdesigner und Fotograf in Berlin: Marken, Verpackungen, Editorial Design und eigene Apps. Zehn Projekte, Lebenslauf und Kontakt.">
+<meta property="og:title" content="Erick Prieto · Portfolio">
+<meta property="og:description" content="Erick Prieto, Grafikdesigner und Fotograf in Berlin: Marken, Verpackungen, Editorial Design und eigene Apps. Zehn Projekte, Lebenslauf und Kontakt.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#f3f3f0,#101214);--ink:light-dark(#121417,#f1f1ee);--mute:light-dark(#5b6166,#9da4a8);
+--line:light-dark(#d7d8d2,#2a2e31);--soft:light-dark(#e8e9e4,#1a1d20);--ac:light-dark(#d93b19,#ff6f4f);
+--disp:'Bricolage Grotesque','Arial Narrow',system-ui,sans-serif;--body:'Instrument Sans',system-ui,sans-serif;
+--e:cubic-bezier(.2,.7,.2,1)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 var(--body);overflow-x:clip;overflow-wrap:break-word;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+p{margin:0 0 14px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,20px)}
+h1,h2,h3{font-family:var(--disp);margin:0;text-wrap:balance}
+:focus-visible{outline:2px solid var(--ac);outline-offset:3px;border-radius:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+/* kopf */
+header{position:sticky;top:0;z-index:50;padding:14px 0;background:color-mix(in srgb,var(--bg) 84%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);transition:box-shadow .3s}
+header.sc{box-shadow:0 1px 0 var(--line)}
+nav{display:flex;justify-content:space-between;align-items:center;gap:12px}
+nav b{font-family:var(--disp);font-weight:700;font-size:18px;letter-spacing:-.01em;white-space:nowrap}
+nav .l{display:flex;gap:2px;align-items:center;flex-shrink:0}
+nav .l a{text-decoration:none;font-size:15px;font-weight:500;color:var(--mute);padding:6px 10px;white-space:nowrap;transition:color .2s}
+nav .l a:hover{color:var(--ink)}
+nav .l a.es{border:1px solid var(--line);border-radius:99px;padding:3px 10px;margin-left:6px;font-size:13px;font-weight:600}
+#th{all:unset;cursor:pointer;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;color:var(--mute);margin-left:2px}
+#th:hover{color:var(--ink);background:var(--soft)}#th svg{width:17px;height:17px}
+@media(max-width:560px){nav b{font-size:16px}nav .l a{padding:6px 6px;font-size:13px}nav .l a.hide{display:none}}
+/* hero */
+.hero{padding-top:clamp(28px,6vw,72px);padding-bottom:clamp(40px,6vw,80px)}
+.kick{font-size:14px;font-weight:600;color:var(--mute);margin-bottom:20px;letter-spacing:.01em}
+h1{font-size:clamp(28px,7.6vw,104px);line-height:1.02;font-weight:800;letter-spacing:-.035em;margin-bottom:28px}
+h1 em{font-style:normal;color:var(--ac)}
+.lead0{max-width:620px;font-size:clamp(17px,1.6vw,20px);color:var(--mute);margin-bottom:44px}
+.tri{display:grid;grid-template-columns:1fr 1fr 1.8fr;gap:clamp(10px,1.6vw,20px);align-items:end}
+.tile{position:relative;display:block;border-radius:10px;overflow:hidden;background:var(--soft);text-decoration:none;color:#fff}
+.tile img{display:block;width:100%;height:100%;object-fit:cover;transition:scale 1.2s var(--e)}
+.tile:hover img{scale:1.05}
+.tile.a,.tile.b{aspect-ratio:4/5}.tile.c{aspect-ratio:8/5}
+.tile.b{margin-bottom:clamp(0px,3vw,36px)}
+.tile>span{position:absolute;inset:auto 0 0 0;padding:44px 16px 14px;background:linear-gradient(transparent,#000a);font-size:14px;line-height:1.35}
+.tile b{display:block;font-family:var(--disp);font-size:clamp(20px,2.4vw,30px);font-weight:700;letter-spacing:-.02em}
+@media(max-width:760px){.tri{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:10px;padding-bottom:6px;margin:0 calc(-1*max(5vw,20px));padding-inline:max(5vw,20px)}
+ .tile{flex:0 0 72vw;scroll-snap-align:start}.tile.c{flex-basis:84vw}.tile.b{margin-bottom:0}}
+.facts{list-style:none;margin:48px 0 0;padding:28px 0 0;border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.facts b{display:block;font-family:var(--disp);font-size:clamp(30px,4vw,48px);font-weight:700;line-height:1;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.facts li>span{display:block;margin-top:8px;font-size:14px;color:var(--mute);line-height:1.4}
+@media(max-width:700px){.facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.idx{padding:0 0 clamp(36px,5vw,64px)}
+.idx p{font-size:13px;font-weight:600;color:var(--mute);margin-bottom:12px}
+.idx ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.idx a{display:inline-flex;gap:8px;align-items:baseline;text-decoration:none;font-size:14px;font-weight:500;padding:6px 14px;border:1px solid var(--line);border-radius:99px;transition:background .2s,color .2s,border-color .2s}
+.idx a>span:first-child{color:var(--mute);font-variant-numeric:tabular-nums;font-size:12px}
+.idx a:hover{background:var(--ink);color:var(--bg);border-color:var(--ink)}.idx a:hover>span:first-child{color:inherit}
+/* hero kompakt + filmstreifen */
+.hero{padding-top:clamp(14px,2.4vw,30px);padding-bottom:clamp(24px,3vw,44px)}
+.hero .kick{margin-bottom:10px}
+.hero h1{font-size:clamp(26px,4.4vw,60px);line-height:1.05;margin-bottom:12px}
+.hero h1 .hl{display:inline;margin-right:.28em}
+.hero .lead0{font-size:clamp(15px,1.4vw,18px);margin-bottom:0;max-width:760px}
+.hero .facts{margin-top:22px;padding-top:16px;gap:16px}
+.hero .facts b{font-size:clamp(22px,2.6vw,32px)}
+.hero .facts li>span{margin-top:4px;font-size:13px}
+.skl{list-style:none;margin:14px 0 0;padding:14px 0 0;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.skl .lb{font-size:13px;font-weight:600;color:var(--mute);margin-right:8px}
+.skl li{font-size:13px;font-weight:500;line-height:1.2;padding:5px 12px;border:1px solid var(--line);border-radius:99px}
+.skl li.k{border-color:var(--ink)}
+/* bühne: eine Seite ohne Scrollen, Projekte öffnen als Ebene */
+html{height:100%}
+body{height:100%;display:flex;flex-direction:column;overflow:hidden}
+header{flex:none}
+main{flex:1;min-height:0;display:flex;flex-direction:column}
+footer{display:none}
+.hero{flex:1;min-height:0;width:100%;display:flex;flex-direction:column;overflow-y:auto;overflow-x:clip;padding-top:clamp(6px,1.4vw,18px);padding-bottom:clamp(10px,1.6vw,22px)}
+.hero>*{flex:none}
+.hero h1{font-size:clamp(24px,3.7vw,50px)}
+.hero .facts{margin-top:10px;padding-top:12px}
+.hero .stage{flex:1 1 auto;min-height:230px;position:relative;margin-top:4px}
+#fs{position:absolute;inset:0 0 32px 0;perspective:1300px;perspective-origin:50% 50%;overflow:hidden;cursor:grab;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+#fs.dr{cursor:grabbing}
+#ring{position:absolute;left:50%;top:50%;width:0;height:0;transform:rotate(-7deg);transform-style:preserve-3d}
+.fr{position:absolute;left:0;top:0;display:block;width:var(--fw,150px);height:var(--fh,190px);color:#fff;text-decoration:none;border-radius:3px;background:linear-gradient(var(--cb),var(--cb)) 7px 12px/calc(100% - 14px) calc(100% - 24px) no-repeat,#0b0c0d;box-shadow:0 10px 24px #0006;will-change:transform,filter;-webkit-user-drag:none}
+.fr::before,.fr::after{content:"";position:absolute;left:0;right:0;height:5px;background:repeating-linear-gradient(90deg,transparent 0 3px,#d8d8d2 3px 8px,transparent 8px 13px)}
+.fr::before{top:3px}.fr::after{bottom:3px}
+.fr img{position:absolute;left:7px;top:12px;width:calc(100% - 14px);height:calc(100% - 24px);object-fit:cover;display:block;-webkit-user-drag:none;user-select:none}
+.fr .ci{position:absolute;left:7px;right:7px;bottom:12px;padding:26px 8px 8px;background:linear-gradient(transparent,#000c);font-size:11px;line-height:1.2;opacity:var(--f,1);transition:opacity .25s}
+.fr .ci b{display:block;font-family:var(--disp);font-size:clamp(13px,1.3vw,17px);letter-spacing:-.01em;margin-top:2px}
+.fr .ci i{font-style:normal;opacity:.75;font-variant-numeric:tabular-nums}
+.fr.plain{color:var(--ci)}.fr.plain .ci{background:none;top:12px;display:flex;flex-direction:column;justify-content:flex-end}
+.fr:focus-visible{outline:2px solid var(--ac);outline-offset:3px}
+.fr.logo .ci{display:none}
+.rl{position:absolute;left:0;right:0;bottom:0;height:30px;display:flex;align-items:center;justify-content:center;gap:6px;flex-wrap:wrap;text-align:center;font-size:14px;pointer-events:none}
+#fl b{font-family:var(--disp);font-size:17px;margin-right:10px}
+#fl{color:var(--mute)}#fl b{color:var(--ink)}
+.hint{color:var(--mute);font-size:13px;margin-left:14px;opacity:.85}
+#tt{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+#tt div{position:absolute;left:0;right:0;top:50%;text-align:center;font-family:var(--disp);font-weight:800;letter-spacing:-.04em;line-height:1;font-size:clamp(44px,10.5vw,168px);white-space:nowrap;color:var(--ink);will-change:transform,opacity}
+.dots{display:flex;gap:0;margin-left:12px;pointer-events:auto}
+.dots button{all:unset;cursor:pointer;width:15px;height:22px;display:grid;place-items:center}
+.dots button::before{content:"";width:5px;height:5px;border-radius:99px;background:var(--mute);opacity:.45;transition:width .35s var(--e),opacity .3s,background .3s}
+.dots button.on::before{width:18px;background:var(--ac);opacity:1}
+.dots button:focus-visible{outline:2px solid var(--ac);outline-offset:1px;border-radius:4px}
+@media(max-width:700px){.rl{height:46px;flex-direction:column;gap:0;line-height:1.3}#fs{inset:0 0 48px 0}#fl b{margin-right:6px}.dots{margin-left:0}}
+/* ebenen */
+.ch,.pn{display:none}
+.ch.open,.pn.open{display:block;position:fixed;inset:var(--hh,58px) 0 0 0;z-index:60;overflow-y:auto;overscroll-behavior:contain;animation:pin .5s var(--e)}
+.pn{background:var(--bg);color:var(--ink)}
+#kontakt.pn{background:var(--ink)}
+#kontakt.open{display:flex;flex-direction:column;justify-content:center}
+.ch.open{padding-top:clamp(64px,8vw,104px)}
+.ch .side{top:64px;max-height:calc(100dvh - var(--hh,58px) - 80px)}
+.pn.open .about{padding-top:clamp(72px,8vw,112px);border-top:0}
+@keyframes pin{from{opacity:0;transform:scale(.96) translateY(24px)}}
+#pb{position:fixed;top:calc(var(--hh,58px) + 10px);left:0;right:0;z-index:70;display:flex;justify-content:flex-end;align-items:center;padding:0 max(3vw,12px);pointer-events:none}
+#pb[hidden],#pb [hidden]{display:none!important}
+#pb>*{pointer-events:auto}
+#pb button,#pb .pg{all:unset;box-sizing:border-box;cursor:pointer;background:#0c0d0ed9;color:#fff;border-radius:99px;font:600 14px/1 var(--body);height:38px;display:inline-flex;align-items:center;justify-content:center;padding:0 16px;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+#pb button:hover{background:#000}
+#pb .pg{cursor:default;padding:0 4px;gap:2px;font-variant-numeric:tabular-nums}
+#pb .pg button{padding:0;width:32px;height:32px;font-size:18px;background:none}
+#pb .pg button:hover{background:#ffffff26}
+#pb #pt{padding:0 8px}
+#pb button:focus-visible{outline:2px solid #fff;outline-offset:2px}
+/* kapitel */
+.ch{background:var(--cb);color:var(--ci);padding:clamp(56px,8vw,112px) 0}
+.grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,72px);align-items:start}
+.ch.nogal .grid{grid-template-columns:minmax(0,1fr)}.ch.nogal .side{max-width:680px}
+.side{position:sticky;top:84px;max-height:calc(100dvh - 104px);overflow-y:auto;scrollbar-width:none;padding-bottom:8px}
+.side::-webkit-scrollbar{display:none}
+.ch.nogal .side{position:static;max-height:none}
+.no{font-size:13px;font-weight:600;letter-spacing:.02em;margin-bottom:14px;opacity:.78}.no b{font-family:var(--disp);font-size:15px}
+.ch h2{font-size:clamp(36px,5.2vw,72px);line-height:1;font-weight:800;letter-spacing:-.035em;margin-bottom:16px}
+.meta{font-size:14px;opacity:.76;margin-bottom:18px}
+.ch .lead{font-size:18px}
+.ch ul{margin:0 0 10px;padding:0;list-style:none}
+.ch li{position:relative;padding-left:22px;margin-bottom:9px;font-size:16px}
+.ch li::before{content:"";position:absolute;left:0;top:.85em;width:10px;height:2px;background:var(--ca)}
+.status{font-size:14px;font-weight:600;margin-top:14px;padding:6px 12px;border:1px solid currentColor;border-radius:99px;width:fit-content;max-width:100%}
+.btn{display:inline-block;margin-top:14px;font-weight:600;font-size:15px;text-decoration:none;border-bottom:2px solid var(--ca);padding-bottom:2px}
+.btn:hover{border-bottom-color:currentColor}
+.sw{display:flex;gap:16px;flex-wrap:wrap;font-size:14px;margin:12px 0 4px}
+.sw>span{display:flex;align-items:center;gap:8px}.sw i{width:18px;height:18px;border-radius:4px;box-shadow:0 0 0 1px #0003}
+.next{display:block;width:fit-content;margin-top:28px;font-size:14px;text-decoration:none;opacity:.8}
+.next b{font-weight:600;border-bottom:1px solid currentColor}.next:hover{opacity:1}
+.gal{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(8px,1.2vw,14px)}
+.gal button{all:unset;display:block;cursor:zoom-in;border-radius:6px;overflow:hidden;background:#0002;line-height:0}
+.gal img{display:block;width:100%;height:auto;transition:scale .9s var(--e)}
+.gal button:hover img{scale:1.03}
+.gal button:focus-visible{outline:2px solid var(--ca);outline-offset:3px}
+.gal .s6{grid-column:span 6}.gal .s3{grid-column:span 3}.gal .s2{grid-column:span 2}
+@media(max-width:900px){.grid{grid-template-columns:minmax(0,1fr)}.side{position:static;max-height:none;overflow:visible}}
+@media(max-width:560px){.gal .s2{grid-column:span 3}.gal .s2:last-child:nth-child(odd){grid-column:span 6}}
+@supports (animation-timeline:view()){
+ @keyframes rise{from{scale:.965;translate:0 28px}}
+ .gal button{animation:rise linear both;animation-timeline:view();animation-range:entry 0% entry 45%}
+}
+/* über mich */
+.about{padding:clamp(56px,8vw,112px) 0;border-top:1px solid var(--line)}
+.ab{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,72px);align-items:start}
+.about .label,.cvs .label,.contact .label{font-size:13px;font-weight:600;color:var(--mute);margin-bottom:12px}
+.about h2,.cvs h2{font-size:clamp(30px,4vw,52px);font-weight:800;letter-spacing:-.03em;line-height:1.05;margin-bottom:20px}
+.about img{width:min(220px,60%);aspect-ratio:3/4;object-fit:cover;border-radius:10px;display:block}
+.about p{max-width:640px}
+@media(max-width:900px){.ab{grid-template-columns:minmax(0,1fr)}}
+.cvs{padding:0 0 clamp(56px,8vw,112px)}
+.cv{margin-top:8px}
+.row{display:grid;grid-template-columns:190px minmax(0,1fr);gap:24px;padding:18px 0;border-bottom:1px solid var(--line)}
+.row .d{font-size:14px;color:var(--mute);font-variant-numeric:tabular-nums;white-space:nowrap}
+.row h3{font-size:18px;font-weight:600;letter-spacing:-.01em}
+.row p{margin:4px 0 0;font-size:15px;color:var(--mute)}
+@media(max-width:600px){.row{grid-template-columns:1fr;gap:2px}}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px;margin-top:56px}
+@media(max-width:760px){.two{grid-template-columns:1fr;gap:40px}}
+.kv{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 16px;font-size:15px;margin:0}
+.kv dt{font-weight:500}.kv dd{margin:0;color:var(--mute);text-align:right}
+.contact{background:var(--ink);color:var(--bg);padding:clamp(56px,8vw,112px) 0}
+.contact .label{color:color-mix(in srgb,var(--bg) 62%,transparent)}
+.contact h2{font-size:clamp(30px,4.6vw,60px);font-weight:800;letter-spacing:-.035em;line-height:1.05;max-width:760px;margin-bottom:36px}
+.cl{display:flex;align-items:center;gap:14px;margin-bottom:10px;flex-wrap:wrap}
+.cl a{font-family:var(--disp);font-size:clamp(20px,2.8vw,32px);font-weight:600;letter-spacing:-.02em;text-decoration:none;border-bottom:2px solid color-mix(in srgb,var(--bg) 30%,transparent);transition:border-color .2s}
+.cl a:hover{border-color:var(--bg)}
+.cp{all:unset;cursor:pointer;font-size:13px;font-weight:600;padding:4px 12px;border:1px solid color-mix(in srgb,var(--bg) 40%,transparent);border-radius:99px}
+.cp:hover{background:color-mix(in srgb,var(--bg) 14%,transparent)}.cp.ok{border-color:var(--bg)}
+footer{background:var(--ink);color:color-mix(in srgb,var(--bg) 62%,transparent);padding:0 0 40px;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;border-top:1px solid color-mix(in srgb,var(--bg) 18%,transparent);padding-top:24px}
+footer button{all:unset;cursor:pointer}footer button:hover{color:var(--bg)}
+/* lightbox */
+dialog{border:0;padding:0;background:transparent;max-width:none;max-height:none;width:100vw;height:100dvh;margin:0;color:#e9eeee}
+dialog::backdrop{background:#0d1112f2}
+dialog[open]{display:grid;grid-template-rows:minmax(0,1fr) auto;justify-items:center;align-items:center;padding:56px 72px 20px;animation:fd .3s}
+@keyframes fd{from{opacity:0}}
+dialog img{display:block;max-width:100%;max-height:100%;object-fit:contain;border-radius:4px}
+dialog .cap{display:flex;gap:16px;align-items:baseline;justify-content:center;text-align:center;margin:14px 0 0;font-size:15px}
+dialog .cap small{color:#9aa6a8;font-size:13px;font-variant-numeric:tabular-nums}
+dialog button{position:fixed;width:46px;height:46px;border-radius:50%;border:0;background:#e9eeee1f;color:#e9eeee;font-size:22px;cursor:pointer;display:grid;place-items:center}
+dialog button:hover{background:#e9eeee3d}
+#lbx{top:14px;right:14px}#lbp{left:12px;top:50%;margin-top:-23px}#lbn{right:12px;top:50%;margin-top:-23px}
+@media(max-width:700px){dialog[open]{padding:60px 8px 14px}#lbp,#lbn{top:auto;bottom:14px;margin:0}#lbp{left:12px}#lbn{right:12px}dialog .cap{padding:0 56px}}
+
+.hl{display:block}
+
+html[data-l=de] [lang=es],html[data-l=es] [lang=de]{display:none!important}
+.lg{display:flex;border:1px solid var(--line);border-radius:99px;padding:2px;margin-left:6px}
+.lg button{all:unset;cursor:pointer;font-size:12px;font-weight:700;letter-spacing:.04em;padding:3px 9px;border-radius:99px;color:var(--mute)}
+.lg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.lg button:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav><a class="brand" href="#arbeiten" style="text-decoration:none;color:inherit"><b>Erick Prieto</b></a><div class="l"><a href="#arbeiten" class="hide"><span lang="de">Arbeiten</span><span lang="es">Trabajos</span></a><a href="#ueber-mich"><span lang="de">Über mich</span><span lang="es">Sobre mí</span></a><a href="#kontakt"><span lang="de">Kontakt</span><span lang="es">Contacto</span></a><div class="lg" role="group" aria-label="Sprache / Idioma"><button type="button" data-set="de" aria-pressed="true">DE</button><button type="button" data-set="es" aria-pressed="false">ES</button></div><button id="th" type="button" aria-label="Hell/Dunkel · Claro/Oscuro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5v17"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/></svg></button></div></nav></div></header>
+
+<main>
+<div class="wrap hero">
+ <p class="kick"><span lang="de">Grafikdesign und Fotografie · Berlin</span><span lang="es">Diseño gráfico y fotografía · Berlín</span></p>
+ <h1><span lang="de"><span class="hl">Ich <em>gestalte</em> es.</span><span class="hl">Ich <em>fotografiere</em> es.</span><span class="hl">Ich <em>baue</em> es.</span></span><span lang="es"><span class="hl">Yo lo <em>diseño</em>.</span><span class="hl">Yo lo <em>fotografío</em>.</span><span class="hl">Yo lo <em>construyo</em>.</span></span></h1>
+ <p class="lead0"><span lang="de">Grafikdesigner und Fotograf, über vier Jahre im Studio, zuletzt als Studioleiter. Vom Logo über das Foto bis zur App in einer Hand.</span><span lang="es">Diseñador gráfico y fotógrafo, más de cuatro años en estudio, el último como jefe de estudio. Del logotipo a la foto y a la app, todo en una mano.</span></p>
+ <div class="stage" id="arbeiten" role="region" aria-label="Projekte · Proyectos">
+  <div id="fs"><div id="ring">
+   <a class="fr" href="#burger-till" style="--cb:#2ebce3"><img src="burger-hero.jpg" alt=""><span class="ci"><i>01</i><b>Burger Till</b></span><span class="ck" hidden><b>Burger Till</b><span lang="de">Marke · Art Direction · Foto</span><span lang="es">Marca · Dirección de arte · Foto</span></span></a>
+   <a class="fr" href="#punch" style="--cb:#14110e"><img src="punch-latas.jpg" alt=""><span class="ci"><i>02</i><b>Punch</b></span><span class="ck" hidden><b>Punch</b><span lang="de">Marke · Verpackung · Illustration</span><span lang="es">Marca · Packaging · Ilustración</span></span></a>
+   <a class="fr" href="#post-studio" style="--cb:#1f3a3b"><img src="ps-luz.jpg" alt=""><span class="ci"><i>03</i><b>Post Studio</b></span><span class="ck" hidden><b>Post Studio</b><span lang="de">App · UX/UI · Fotografie</span><span lang="es">App · UX/UI · Fotografía</span></span></a>
+   <a class="fr" href="#sazon" style="--cb:#f1e7d9"><img src="sazon-cover.jpg" alt="" loading="lazy"><span class="ci"><i>04</i><b><span lang="de">SAZÓN Magazin</span><span lang="es">Revista SAZÓN</span></b></span><span class="ck" hidden><b>SAZÓN</b><span lang="de">Editorial · Foodfotografie</span><span lang="es">Editorial · Fotografía gastronómica</span></span></a>
+   <a class="fr" href="#waffle" style="--cb:#4f1011"><img src="waffle-boscoso.jpg" alt="" loading="lazy"><span class="ci"><i>05</i><b>Waffle Boscoso</b></span><span class="ck" hidden><b>Waffle Boscoso</b><span lang="de">Plakat · Produktfotografie</span><span lang="es">Cartel · Fotografía de producto</span></span></a>
+   <a class="fr" href="#espana-top-10" style="--cb:#f6ecd9"><img src="top10-cover.jpg" alt="" loading="lazy"><span class="ci"><i>06</i><b>España Top 10</b></span><span class="ck" hidden><b>España Top 10</b><span lang="de">Editorial · Layout</span><span lang="es">Editorial · Maquetación</span></span></a>
+   <a class="fr" href="#fj-cruiser" style="--cb:#9a4423"><img src="toyota-cartel.jpg" alt="" loading="lazy"><span class="ci"><i>07</i><b>FJ Cruiser 2006</b></span><span class="ck" hidden><b>FJ Cruiser 2006</b><span lang="de">Werbeplakat · Fotomontage</span><span lang="es">Cartel publicitario · Fotomontaje</span></span></a>
+   <a class="fr" href="#cosecha-de-almas" style="--cb:#0f1430"><img src="cosecha-intro.jpg" alt="" loading="lazy"><span class="ci"><i>08</i><b>Cosecha de Almas</b></span><span class="ck" hidden><b>Cosecha de Almas</b><span lang="de">Spiel · Game Design · Illustration</span><span lang="es">Videojuego · Game design · Ilustración</span></span></a>
+   <a class="fr" href="#cokdi-und-bob" style="--cb:#1b5c68"><img src="cuento-portada.jpg" alt="" loading="lazy"><span class="ci"><i>09</i><b>Cokdi &amp; Bob</b></span><span class="ck" hidden><b>Cokdi &amp; Bob</b><span lang="de">Kinderbuch · Konzept</span><span lang="es">Libro infantil · Concepto</span></span></a>
+   <a class="fr logo" href="#mi-taller-de-tejido" style="--cb:#faf7ef"><img src="taller-logo.jpg" alt="" loading="lazy"><span class="ci"><i>10</i><b>Mi Taller de Tejido</b></span><span class="ck" hidden><b>Mi Taller de Tejido</b><span lang="de">App · Barrierefreiheit</span><span lang="es">App · Accesibilidad</span></span></a>
+  </div></div>
+  <div class="rl"><span id="fl" aria-live="polite"></span><span class="dots" id="dts" role="group" aria-label="Projekte · Proyectos"></span></div>
+ </div>
+ <ul class="facts">
+  <li><b>4+</b><span><span lang="de">Jahre als Fotograf im Studio</span><span lang="es">años como fotógrafo en estudio</span></span></li>
+  <li><b>700</b><span><span lang="de">Bilder pro Woche retuschiert</span><span lang="es">imágenes retocadas por semana</span></span></li>
+  <li><b>+15 %</b><span><span lang="de">über dem Umsatzziel im Studio</span><span lang="es">sobre el objetivo de ventas del estudio</span></span></li>
+  <li><b>5</b><span><span lang="de">Personen im Studio-Team geleitet</span><span lang="es">personas dirigidas en el equipo del estudio</span></span></li>
+ </ul>
+ <ul class="skl" aria-label="Skills"><li class="lb">Skills</li><li class="k">Photoshop</li><li class="k">Lightroom</li><li class="k">Capture One</li><li>Illustrator</li><li>InDesign</li><li>Figma</li><li>After Effects</li><li>Acrobat Pro</li><li><span lang="de">Studiofotografie</span><span lang="es">Fotografía de estudio</span></li><li><span lang="de">Retusche</span><span lang="es">Retoque</span></li><li><span lang="de">Teamleitung</span><span lang="es">Liderazgo de equipo</span></li><li><span lang="de">Verkauf</span><span lang="es">Ventas</span></li><li><span lang="de">Generative KI</span><span lang="es">IA generativa</span></li><li>Unity</li></ul>
+</div>
+<section class="ch" id="burger-till" style="--cb:#2ebce3;--ci:#0b1c26;--ca:#f9ba21"><div class="wrap grid"><div class="side"><p class="no"><b>01</b> / 10 · <span lang="de">Marke · Art Direction · Foto</span><span lang="es">Marca · Dirección de arte · Foto</span></p><h2><span lang="de">Burger Till</span><span lang="es">Burger Till</span></h2><p class="meta"><span lang="de">Markenidentität, Art Direction und Brand Manual · Konzeptprojekt · 2026</span><span lang="es">Identidad de marca, dirección de arte y manual de marca · Proyecto conceptual · 2026</span></p><p class="lead"><span lang="de">Identität für ein unabhängiges Smash-Burger-Restaurant, gedacht für ein junges Publikum, das Authentizität sucht. Claim: „Made to crave“.</span><span lang="es">Identidad para un restaurante independiente de smash burgers, pensada para un público joven que busca autenticidad. Eslogan: «Made to crave».</span></p><ul><li><span lang="de">Kräftiges typografisches Logo, das auf Bildschirm, Schildern und Verpackungen funktioniert.</span><span lang="es">Logotipo tipográfico potente que funciona en pantalla, rótulos y envases.</span></li><li><span lang="de">Eigenes Muster, inspiriert von den Saucenflaschen des Hauses.</span><span lang="es">Patrón propio, inspirado en las botellas de salsa de la casa.</span></li><li><span lang="de">Eigene Fotografie und eigenes Food Styling vor kräftigem Blau.</span><span lang="es">Fotografía y food styling propios sobre un azul intenso.</span></li><li><span lang="de">Brand Manual (22 Seiten, InDesign): Markendefinition, Logokonstruktion, Varianten, Mindestgrößen, Schutzzone, Typografie, Farben, Muster und Anwendungen.</span><span lang="es">Manual de marca (22 páginas, InDesign): definición de la marca, construcción del logotipo, versiones, tamaños mínimos, zona de protección, tipografía, colores, patrón y aplicaciones.</span></li></ul><div class="sw"><span><i style="background:#f9ba21"></i>#f9ba21</span><span><i style="background:#2ebce3"></i>#2ebce3</span></div><a class="next" href="#punch"><span lang="de">Nächstes Projekt: <b>Punch ↓</b></span><span lang="es">Siguiente proyecto: <b>Punch ↓</b></span></a></div><div class="gal"><button type="button" class="s6" data-de="Burger und Pommes mit dem Markenmuster" data-es="Hamburguesa y patatas con el patrón de la marca"><img src="burger-hero.jpg" data-de="Burger und Pommes mit dem Markenmuster" data-es="Hamburguesa y patatas con el patrón de la marca" alt="Burger und Pommes mit dem Markenmuster" loading="lazy" decoding="async"></button><button type="button" class="s3" data-de="Typografisches Motiv" data-es="Motivo tipográfico"><img src="burger-stack.jpg" data-de="Typografisches Motiv" data-es="Motivo tipográfico" alt="Typografisches Motiv" loading="lazy" decoding="async"></button><button type="button" class="s3" data-de="Liefertüte mit Markenmuster" data-es="Bolsa de reparto con el patrón de la marca"><img src="burger-bolsa.jpg" data-de="Liefertüte mit Markenmuster" data-es="Bolsa de reparto con el patrón de la marca" alt="Liefertüte mit Markenmuster" loading="lazy" decoding="async"></button><button type="button" class="s6" data-de="Logo und Varianten" data-es="Logotipo y versiones"><img src="burger-logos.jpg" data-de="Logo und Varianten" data-es="Logotipo y versiones" alt="Logo und Varianten" loading="lazy" decoding="async"></button><button type="button" class="s3" data-de="Brand Manual: Definition der Marke" data-es="Manual de marca: definición de la marca"><img src="mic-definicion.jpg" data-de="Brand Manual: Definition der Marke" data-es="Manual de marca: definición de la marca" alt="Brand Manual: Definition der Marke" loading="lazy" decoding="async"></button><button type="button" class="s3" data-de="Brand Manual: Logotyp, Prozess und Elemente" data-es="Manual de marca: logotipo, proceso y elementos"><img src="mic-logo.jpg" data-de="Brand Manual: Logotyp, Prozess und Elemente" data-es="Manual de marca: logotipo, proceso y elementos" alt="Brand Manual: Logotyp, Prozess und Elemente" loading="lazy" decoding="async"></button><button type="button" class="s3" data-de="Brand Manual: Versionen und ihr Einsatz" data-es="Manual de marca: versiones y su uso"><img src="mic-versionen.jpg" data-de="Brand Manual: Versionen und ihr Einsatz" data-es="Manual de marca: versiones y su uso" alt="Brand Manual: Versionen und ihr Einsatz" loading="lazy" decoding="async"></button><button type="button" class="s3" data-de="Brand Manual: Konstruktionsraster" data-es="Manual de marca: retícula de construcción"><img src="mic-raster.jpg" data-de="Brand Manual: Konstruktionsraster" data-es="Manual de marca: retícula de construcción" alt="Brand Manual: Konstruktionsraster" loading="lazy" decoding="async"></button><button type="button" class="s3" data-de="Brand Manual: Typografie" data-es="Manual de marca: tipografía"><img src="mic-typo.jpg" data-de="Brand Manual: Typografie" data-es="Manual de marca: tipografía" alt="Brand Manual: Typografie" loading="lazy" decoding="async"></button><button type="button" class="s3" data-de="Brand Manual: Unternehmensfarben" data-es="Manual de marca: colores corporativos"><img src="mic-farben.jpg" data-de="Brand Manual: Unternehmensfarben" data-es="Manual de marca: colores corporativos" alt="Brand Manual: Unternehmensfarben" loading="lazy" decoding="async"></button><button type="button" class="s3" data-de="Brand Manual: Markenmuster" data-es="Manual de marca: patrón de la marca"><img src="mic-muster.jpg" data-de="Brand Manual: Markenmuster" data-es="Manual de marca: patrón de la marca" alt="Brand Manual: Markenmuster" loading="lazy" decoding="async"></button><button type="button" class="s3" data-de="Brand Manual: Anwendung auf Tüten und Boxen" data-es="Manual de marca: aplicación en bolsas y cajas"><img src="mic-bolsas.jpg" data-de="Brand Manual: Anwendung auf Tüten und Boxen" data-es="Manual de marca: aplicación en bolsas y cajas" alt="Brand Manual: Anwendung auf Tüten und Boxen" loading="lazy" decoding="async"></button></div></div></section>
+<section class="ch" id="punch" style="--cb:#14110e;--ci:#f1e8d6;--ca:#f2a93b"><div class="wrap grid"><div class="side"><p class="no"><b>02</b> / 10 · <span lang="de">Marke · Verpackung · Illustration</span><span lang="es">Marca · Packaging · Ilustración</span></p><h2><span lang="de">Punch</span><span lang="es">Punch</span></h2><p class="meta"><span lang="de">Brand Design und Packaging · Konzeptprojekt · 2026</span><span lang="es">Diseño de marca y packaging · Proyecto conceptual · 2026</span></p><p class="lead"><span lang="de">Alle Energy-Drinks sagen dasselbe, keiner steht für etwas. Punch entsteht für die urbane Kultur: Skater, Gamer, Street-Art-Künstler und die Generation Z.</span><span lang="es">Todas las bebidas energéticas dicen lo mismo y ninguna representa algo. Punch nace para la cultura urbana: skaters, gamers, artistas de arte callejero y la generación Z.</span></p><ul><li><span lang="de">Fünf Sorten mit eigener Figur und Farbe. Alle Figuren habe ich selbst gezeichnet.</span><span lang="es">Cinco sabores, cada uno con su personaje y su color. Todos los personajes los dibujé yo.</span></li><li><span lang="de">Ästhetik der 90er und 2000er, Lowbrow Art, Skate und Graffiti.</span><span lang="es">Estética de los 90 y los 2000, lowbrow art, skate y grafiti.</span></li><li><span lang="de">Logo, Etiketten nach Maß (210 × 238 mm), Mockups und Lifestyle-Bilder.</span><span lang="es">Logotipo, etiquetas a medida (210 × 238 mm), mockups e imágenes de estilo de vida.</span></li></ul><a class="next" href="#post-studio"><span lang="de">Nächstes Projekt: <b>Post Studio ↓</b></span><span lang="es">Siguiente proyecto: <b>Post Studio ↓</b></span></a></div><div class="gal"><button type="button" class="s6" data-de="Die ganze Range auf einer Skate-Rampe" data-es="Toda la gama sobre una rampa de skate"><img src="punch-latas.jpg" data-de="Die ganze Range auf einer Skate-Rampe" data-es="Toda la gama sobre una rampa de skate" alt="Die ganze Range auf einer Skate-Rampe" loading="lazy" decoding="async"></button><button type="button" class="s3" data-de="Dose Skate Coco" data-es="Lata Skate Coco"><img src="punch-coco.jpg" data-de="Dose Skate Coco" data-es="Lata Skate Coco" alt="Dose Skate Coco" loading="lazy" decoding="async"></button><button type="button" class="s3" data-de="Dose Zap Tutifruti" data-es="Lata Zap Tutifruti"><img src="punch-zap.jpg" data-de="Dose Zap Tutifruti" data-es="Lata Zap Tutifruti" alt="Dose Zap Tutifruti" loading="lazy" decoding="async"></button><button type="button" class="s6" data-de="Punch im urbanen Umfeld" data-es="Punch en un entorno urbano"><img src="punch-bokeh.jpg" data-de="Punch im urbanen Umfeld" data-es="Punch en un entorno urbano" alt="Punch im urbanen Umfeld" loading="lazy" decoding="async"></button><button type="button" class="s3" data-de="Figuren von Tropical Skate" data-es="Personajes de Tropical Skate"><img src="punch-ilus.jpg" data-de="Figuren von Tropical Skate" data-es="Personajes de Tropical Skate" alt="Figuren von Tropical Skate" loading="lazy" decoding="async"></button><button type="button" class="s3" data-de="Etikett Coco Banana" data-es="Etiqueta Coco Banana"><img src="punch-etiqueta.jpg" data-de="Etikett Coco Banana" data-es="Etiqueta Coco Banana" alt="Etikett Coco Banana" loading="lazy" decoding="async"></button></div></div></section>
+<section class="ch" id="post-studio" style="--cb:#1f3a3b;--ci:#e9f1ef;--ca:#f08a3c"><div class="wrap grid"><div class="side"><p class="no"><b>03</b> / 10 · <span lang="de">App · UX/UI · Fotografie</span><span lang="es">App · UX/UI · Fotografía</span></p><h2><span lang="de">Post Studio</span><span lang="es">Post Studio</span></h2><p class="meta"><span lang="de">Eigene App · UX/UI-Design und Entwicklung · 2026</span><span lang="es">App propia · Diseño UX/UI y desarrollo · 2026</span></p><p class="lead"><span lang="de">Mein Bildeditor und Auslieferungssystem für Kunden. Er bündelt in einem Ablauf, was ich vorher getrennt in Lightroom, Picdrop und Canva gemacht habe: Termin, Auswahl, Bearbeitung, Galerie und Post.</span><span lang="es">Mi editor de imágenes y sistema de entrega a clientes. Reúne en un solo flujo lo que antes hacía por separado en Lightroom, Picdrop y Canva: cita, selección, edición, galería y publicación.</span></p><ul><li><span lang="de">Editor „Luz“ in dunklem Perlgrau, damit der Hintergrund die Farbwahrnehmung nicht verfälscht.</span><span lang="es">Editor «Luz» en gris perla oscuro para que el fondo no altere la percepción del color.</span></li><li><span lang="de">Private Galerien: Kunden wählen zu Hause, freigegeben werden nur die gewünschten Fotos.</span><span lang="es">Galerías privadas: los clientes eligen en casa y solo se entregan las fotos deseadas.</span></li><li><span lang="de">Datenschutz von Anfang an: automatische Löschung, Texte in drei Sprachen.</span><span lang="es">Protección de datos desde el inicio: borrado automático y textos en tres idiomas.</span></li></ul><p class="status"><span lang="de">Im Einsatz mit Kunden, auf PC und iPhone</span><span lang="es">En uso con clientes, en PC y iPhone</span></p><a class="btn" href="https://claude.ai/artifact/KLSA5g6WXu2jiEJ6fPrqBA" target="_blank" rel="noopener"><span lang="de">Ausführliche Fallstudie lesen (auf Spanisch)</span><span lang="es">Leer el caso de estudio completo</span></a><a class="next" href="#sazon"><span lang="de">Nächstes Projekt: <b>SAZÓN Magazin ↓</b></span><span lang="es">Siguiente proyecto: <b>Revista SAZÓN ↓</b></span></a></div><div class="gal"><button type="button" class="s6" data-de="Bildeditor Luz" data-es="Editor de imágenes Luz"><img src="ps-luz.jpg" data-de="Bildeditor Luz" data-es="Editor de imágenes Luz" alt="Bildeditor Luz" loading="lazy" decoding="async"></button><button type="button" class="s3" data-de="Bereich Auswahl" data-es="Sección de selección"><img src="ps-auswahl.jpg" data-de="Bereich Auswahl" data-es="Sección de selección" alt="Bereich Auswahl" loading="lazy" decoding="async"></button><button type="button" class="s3" data-de="Eigene Vorlagen für Instagram und Flyer" data-es="Plantillas propias para Instagram y flyers"><img src="ps-vorlagen.jpg" data-de="Eigene Vorlagen für Instagram und Flyer" data-es="Plantillas propias para Instagram y flyers" alt="Eigene Vorlagen für Instagram und Flyer" loading="lazy" decoding="async"></button><button type="button" class="s3" data-de="Vereinfachter Handy-Modus" data-es="Modo móvil simplificado"><img src="ps-mobil.jpg" data-de="Vereinfachter Handy-Modus" data-es="Modo móvil simplificado" alt="Vereinfachter Handy-Modus" loading="lazy" decoding="async"></button><button type="button" class="s3" data-de="Terminkalender mit Kundennummern (Beispieldaten)" data-es="Calendario de citas con números de cliente (datos de ejemplo)"><img src="ps-termine.jpg" data-de="Terminkalender mit Kundennummern (Beispieldaten)" data-es="Calendario de citas con números de cliente (datos de ejemplo)" alt="Terminkalender mit Kundennummern (Beispieldaten)" loading="lazy" decoding="async"></button></div></div></section>
+<section class="ch" id="sazon" style="--cb:#f1e7d9;--ci:#231712;--ca:#b5451b"><div class="wrap grid"><div class="side"><p class="no"><b>04</b> / 10 · <span lang="de">Editorial · Foodfotografie</span><span lang="es">Editorial · Fotografía gastronómica</span></p><h2><span lang="de">SAZÓN Magazin</span><span lang="es">Revista SAZÓN</span></h2><p class="meta"><span lang="de">Editorial Design und Foodfotografie · Konzeptprojekt · 2025</span><span lang="es">Diseño editorial y fotografía gastronómica · Proyecto conceptual · 2025</span></p><p class="lead"><span lang="de">Ein 16-seitiges Magazin über die lateinamerikanische Küche von Chefkoch Manuel Machaca aus La Paz. Fotografie und Gestaltung stammen komplett von mir.</span><span lang="es">Una revista de 16 páginas sobre la cocina latinoamericana del chef Manuel Machaca, de La Paz. La fotografía y el diseño son completamente míos.</span></p><ul><li><span lang="de">Interview, Rezepte mit Schritt-für-Schritt-Anleitungen, Menü und Reservierungsseite.</span><span lang="es">Entrevista, recetas con instrucciones paso a paso, menú y página de reservas.</span></li><li><span lang="de">Ruhiges Layout mit viel Weißraum, damit die Gerichte wirken.</span><span lang="es">Maquetación serena con mucho espacio en blanco para que los platos luzcan.</span></li></ul><a class="next" href="#waffle"><span lang="de">Nächstes Projekt: <b>Waffle Boscoso ↓</b></span><span lang="es">Siguiente proyecto: <b>Waffle Boscoso ↓</b></span></a></div><div class="gal"><button type="button" class="s3" data-de="Titelseite" data-es="Portada"><img src="sazon-cover.jpg" data-de="Titelseite" data-es="Portada" alt="Titelseite" loading="lazy" decoding="async"></button><button type="button" class="s3" data-de="Interview" data-es="Entrevista"><img src="sazon-interview.jpg" data-de="Interview" data-es="Entrevista" alt="Interview" loading="lazy" decoding="async"></button><button type="button" class="s3" data-de="Rezept: Pilzcremesuppe" data-es="Receta: crema de champiñones"><img src="sazon-suppe.jpg" data-de="Rezept: Pilzcremesuppe" data-es="Receta: crema de champiñones" alt="Rezept: Pilzcremesuppe" loading="lazy" decoding="async"></button><button type="button" class="s3" data-de="Reportage: Bolivien auf dem Teller" data-es="Reportaje: Bolivia en el plato"><img src="sazon-bolivien.jpg" data-de="Reportage: Bolivien auf dem Teller" data-es="Reportaje: Bolivia en el plato" alt="Reportage: Bolivien auf dem Teller" loading="lazy" decoding="async"></button><button type="button" class="s3" data-de="Hähnchen mit essbaren Blüten" data-es="Pollo con flores comestibles"><img src="sazon-huhn.jpg" data-de="Hähnchen mit essbaren Blüten" data-es="Pollo con flores comestibles" alt="Hähnchen mit essbaren Blüten" loading="lazy" decoding="async"></button><button type="button" class="s3" data-de="Die Speisekarte" data-es="La carta"><img src="sazon-menu.jpg" data-de="Die Speisekarte" data-es="La carta" alt="Die Speisekarte" loading="lazy" decoding="async"></button></div></div></section>
+<section class="ch" id="waffle" style="--cb:#4f1011;--ci:#f5d4b7;--ca:#ffb27a"><div class="wrap grid"><div class="side"><p class="no"><b>05</b> / 10 · <span lang="de">Plakat · Produktfotografie</span><span lang="es">Cartel · Fotografía de producto</span></p><h2><span lang="de">Waffle Boscoso</span><span lang="es">Waffle Boscoso</span></h2><p class="meta"><span lang="de">Plakat · Gastronomie · Produktfotografie</span><span lang="es">Cartel · Gastronomía · Fotografía de producto</span></p><p class="lead"><span lang="de">Ein Plakat, bei dem die Farbe die Hauptbotschaft ist: „Der Geschmack des Waldes“. Tiefes Rot für Wärme und Süße, Creme für die Textur der Waffel. Dazu ein zweites Plakat: „Waffle, außen knusprig, innen weich“.</span><span lang="es">Un cartel donde el color es el mensaje principal: «El sabor del bosque». Rojo profundo para el calor y la dulzura, crema para la textura del gofre. Y un segundo cartel: «Waffle, crujiente por fuera, suave por dentro».</span></p><ul><li><span lang="de">Eigene Fotografie mit Studiolicht und Stativ.</span><span lang="es">Fotografía propia con luz de estudio y trípode.</span></li><li><span lang="de">Klare Hierarchie zwischen Produkt und Konzept.</span><span lang="es">Jerarquía clara entre producto y concepto.</span></li></ul><div class="sw"><span><i style="background:#4f1011"></i>#4f1011</span><span><i style="background:#f5d4b7"></i>#f5d4b7</span><span><span lang="de">Schriften: Abolition, Fírelli</span><span lang="es">Tipografías: Abolition, Fírelli</span></span></div><a class="next" href="#espana-top-10"><span lang="de">Nächstes Projekt: <b>España Top 10 ↓</b></span><span lang="es">Siguiente proyecto: <b>España Top 10 ↓</b></span></a></div><div class="gal"><button type="button" class="s3" data-de="Plakat Waffle Boscoso" data-es="Cartel Waffle Boscoso"><img src="waffle-boscoso.jpg" data-de="Plakat Waffle Boscoso" data-es="Cartel Waffle Boscoso" alt="Plakat Waffle Boscoso" loading="lazy" decoding="async"></button><button type="button" class="s3" data-de="Plakat Waffle" data-es="Cartel Waffle"><img src="waffle-cartel.jpg" data-de="Plakat Waffle" data-es="Cartel Waffle" alt="Plakat Waffle" loading="lazy" decoding="async"></button><button type="button" class="s3" data-de="Mockup als Straßenbanner" data-es="Mockup como banderola de calle"><img src="waffle-farola.jpg" data-de="Mockup als Straßenbanner" data-es="Mockup como banderola de calle" alt="Mockup als Straßenbanner" loading="lazy" decoding="async"></button><button type="button" class="s3" data-de="Mockup am Zaun einer Veranstaltung" data-es="Mockup en la valla de un evento"><img src="waffle-valla.jpg" data-de="Mockup am Zaun einer Veranstaltung" data-es="Mockup en la valla de un evento" alt="Mockup am Zaun einer Veranstaltung" loading="lazy" decoding="async"></button></div></div></section>
+<section class="ch" id="espana-top-10" style="--cb:#f6ecd9;--ci:#1d2a44;--ca:#9c1f3a"><div class="wrap grid"><div class="side"><p class="no"><b>06</b> / 10 · <span lang="de">Editorial · Layout</span><span lang="es">Editorial · Maquetación</span></p><h2><span lang="de">España Top 10</span><span lang="es">España Top 10</span></h2><p class="meta"><span lang="de">Editorial Design · Studienprojekt (Master.D) · 2026</span><span lang="es">Diseño editorial · Proyecto de estudios (Master.D) · 2026</span></p><p class="lead"><span lang="de">Ein 12-seitiger Reiseführer zu zehn Wahrzeichen Spaniens, von der Alhambra bis zur Kathedrale von Santiago. Das Layout ist komplett in InDesign umgesetzt.</span><span lang="es">Una guía de 12 páginas con diez monumentos de España, de la Alhambra a la catedral de Santiago. La maquetación está hecha completamente en InDesign.</span></p><ul><li><span lang="de">Einheitliches Raster mit großem Bild oben und ruhigem Textblock, dazu eine klare Farbwelt ohne Verläufe (Granat, Dunkelblau, Ocker, Creme).</span><span lang="es">Retícula uniforme con imagen grande arriba y bloque de texto sereno, con una paleta clara sin degradados (granate, azul oscuro, ocre, crema).</span></li><li><span lang="de">Mustervorlage mit Seitenzahlen, Absatz- und Zeichenformaten sowie automatischem Inhaltsverzeichnis.</span><span lang="es">Página maestra con numeración, estilos de párrafo y de carácter y tabla de contenidos automática.</span></li><li><span lang="de">Routenkarte als Vektorgrafik. Bilder in 300 ppi, CMYK (FOGRA39), druckfertig.</span><span lang="es">Mapa de la ruta en vectores. Imágenes a 300 ppp, CMYK (FOGRA39), listo para imprimir.</span></li></ul><p class="meta"><span lang="de">Bildmaterial und Basisinformationen stammen aus öffentlichen Quellen (spain.info, Stockfotos).</span><span lang="es">Las imágenes y la información base proceden de fuentes públicas (spain.info, fotos de stock).</span></p><a class="next" href="#fj-cruiser"><span lang="de">Nächstes Projekt: <b>FJ Cruiser 2006 ↓</b></span><span lang="es">Siguiente proyecto: <b>FJ Cruiser 2006 ↓</b></span></a></div><div class="gal"><button type="button" class="s3" data-de="Titelseite" data-es="Portada"><img src="top10-cover.jpg" data-de="Titelseite" data-es="Portada" alt="Titelseite" loading="lazy" decoding="async"></button><button type="button" class="s3" data-de="Routenkarte mit den zehn Stationen" data-es="Mapa de la ruta con las diez paradas"><img src="top10-karte.jpg" data-de="Routenkarte mit den zehn Stationen" data-es="Mapa de la ruta con las diez paradas" alt="Routenkarte mit den zehn Stationen" loading="lazy" decoding="async"></button><button type="button" class="s2" data-de="Palacio Real de Madrid" data-es="Palacio Real de Madrid"><img src="top10-palacio.jpg" data-de="Palacio Real de Madrid" data-es="Palacio Real de Madrid" alt="Palacio Real de Madrid" loading="lazy" decoding="async"></button><button type="button" class="s2" data-de="Basílica de la Sagrada Família" data-es="Basílica de la Sagrada Família"><img src="top10-sagrada.jpg" data-de="Basílica de la Sagrada Família" data-es="Basílica de la Sagrada Família" alt="Basílica de la Sagrada Família" loading="lazy" decoding="async"></button><button type="button" class="s2" data-de="Alhambra de Granada" data-es="Alhambra de Granada"><img src="top10-alhambra.jpg" data-de="Alhambra de Granada" data-es="Alhambra de Granada" alt="Alhambra de Granada" loading="lazy" decoding="async"></button></div></div></section>
+<section class="ch" id="fj-cruiser" style="--cb:#9a4423;--ci:#fff1dc;--ca:#f3b46b"><div class="wrap grid"><div class="side"><p class="no"><b>07</b> / 10 · <span lang="de">Werbeplakat · Fotomontage</span><span lang="es">Cartel publicitario · Fotomontaje</span></p><h2><span lang="de">FJ Cruiser 2006</span><span lang="es">FJ Cruiser 2006</span></h2><p class="meta"><span lang="de">Werbeplakat · Studienprojekt, kein Auftrag von Toyota</span><span lang="es">Cartel publicitario · Proyecto de estudios, no es un encargo de Toyota</span></p><p class="lead"><span lang="de">Ein Retro-Vintage-Plakat mit Erdtönen und warmem Licht. Das Auto ist ein Modell im Maßstab, das ich selbst fotografiert und mit Schatten, Schärfentiefe und Sandpartikeln in Photoshop integriert habe.</span><span lang="es">Un cartel retro-vintage con tonos tierra y luz cálida. El coche es una maqueta a escala que fotografié yo mismo e integré en Photoshop con sombras, profundidad de campo y partículas de arena.</span></p><ul><li><span lang="de">Der Weg zum Plakat: Foto der Maquette im Sand, dasselbe Set mit warmem Licht, Wüstenhintergrund aus einem Stockfoto, dann die Montage in Photoshop. Die ersten drei Bilder zeigen die Ausgangsfotos.</span><span lang="es">El camino al cartel: foto de la maqueta en la arena, el mismo set con luz cálida, fondo de desierto de una foto de stock y después el montaje en Photoshop. Las tres primeras imágenes muestran las fotos de partida.</span></li><li><span lang="de">Druckfertige Datei in A3, CMYK, 300 dpi.</span><span lang="es">Archivo listo para imprimir en A3, CMYK, 300 ppp.</span></li></ul><a class="next" href="#cosecha-de-almas"><span lang="de">Nächstes Projekt: <b>Cosecha de Almas ↓</b></span><span lang="es">Siguiente proyecto: <b>Cosecha de Almas ↓</b></span></a></div><div class="gal"><button type="button" class="s3" data-de="Ausgangsfoto: die Maquette im Sand" data-es="Foto de partida: la maqueta en la arena"><img src="fj-foto-maqueta.jpg" data-de="Ausgangsfoto: die Maquette im Sand" data-es="Foto de partida: la maqueta en la arena" alt="Ausgangsfoto: die Maquette im Sand" loading="lazy" decoding="async"></button><button type="button" class="s3" data-de="Dasselbe Set mit warmem Licht" data-es="El mismo set con luz cálida"><img src="fj-foto-luz.jpg" data-de="Dasselbe Set mit warmem Licht" data-es="El mismo set con luz cálida" alt="Dasselbe Set mit warmem Licht" loading="lazy" decoding="async"></button><button type="button" class="s6" data-de="Wüstenhintergrund (Stockfoto)" data-es="Fondo de desierto (foto de stock)"><img src="fj-fondo-desierto.jpg" data-de="Wüstenhintergrund (Stockfoto)" data-es="Fondo de desierto (foto de stock)" alt="Wüstenhintergrund (Stockfoto)" loading="lazy" decoding="async"></button><button type="button" class="s6" data-de="Finales Plakat" data-es="Cartel final"><img src="toyota-cartel.jpg" data-de="Finales Plakat" data-es="Cartel final" alt="Finales Plakat" loading="lazy" decoding="async"></button><button type="button" class="s6" data-de="Mockup auf einer Plakatwand" data-es="Mockup en una valla publicitaria"><img src="toyota-valla.jpg" data-de="Mockup auf einer Plakatwand" data-es="Mockup en una valla publicitaria" alt="Mockup auf einer Plakatwand" loading="lazy" decoding="async"></button><button type="button" class="s3" data-de="Gerahmtes Mockup" data-es="Mockup enmarcado"><img src="toyota-marco.jpg" data-de="Gerahmtes Mockup" data-es="Mockup enmarcado" alt="Gerahmtes Mockup" loading="lazy" decoding="async"></button><button type="button" class="s3" data-de="Mockup auf dem Arbeitstisch" data-es="Mockup sobre la mesa de trabajo"><img src="toyota-mesa.jpg" data-de="Mockup auf dem Arbeitstisch" data-es="Mockup sobre la mesa de trabajo" alt="Mockup auf dem Arbeitstisch" loading="lazy" decoding="async"></button></div></div></section>
+<section class="ch" id="cosecha-de-almas" style="--cb:#0f1430;--ci:#efe4cf;--ca:#8fe3c0"><div class="wrap grid"><div class="side"><p class="no"><b>08</b> / 10 · <span lang="de">Spiel · Game Design · Illustration</span><span lang="es">Videojuego · Game design · Ilustración</span></p><h2><span lang="de">Cosecha de Almas</span><span lang="es">Cosecha de Almas</span></h2><p class="meta"><span lang="de">2D-Videospiel · Game Design und Illustration · 2026</span><span lang="es">Videojuego 2D · Game design e ilustración · 2026</span></p><p class="lead"><span lang="de">Ein Jump ’n’ Run auf Basis meiner eigenen Sensenmann-Illustrationen, im Stil eines Indie-Game-Posters mit Licht und Schatten für einen 3D-Look.</span><span lang="es">Un juego de plataformas basado en mis propias ilustraciones de la Parca, con estética de póster de juego indie y luces y sombras para un aspecto 3D.</span></p><ul><li><span lang="de">Zwei spielbare Figuren: Morgo, sarkastisch mit schwerer Sense, und Calaquín, schneller mit Dreifachsprung.</span><span lang="es">Dos personajes jugables: Morgo, sarcástico con una guadaña pesada, y Calaquín, más rápido y con triple salto.</span></li><li><span lang="de">Sieben schwebende Inseln mit eigener Architektur und eigenem Endgegner.</span><span lang="es">Siete islas flotantes, cada una con su propia arquitectura y su propio jefe final.</span></li><li><span lang="de">Opening, Shop, Trophäensaal und drei Sprachen.</span><span lang="es">Intro, tienda, sala de trofeos y tres idiomas.</span></li></ul><p class="status"><span lang="de">Spielbarer HTML5-Prototyp, Umsetzung in Unity für PC und Smartphone</span><span lang="es">Prototipo jugable en HTML5, versión en Unity para PC y móvil</span></p><a class="next" href="#cokdi-und-bob"><span lang="de">Nächstes Projekt: <b>Die Abenteuer von Cokdi und Bob ↓</b></span><span lang="es">Siguiente proyecto: <b>Las aventuras de Cokdi y Bob ↓</b></span></a></div><div class="gal"><button type="button" class="s6" data-de="Figurenauswahl: Morgo und Calaquín" data-es="Selección de personaje: Morgo y Calaquín"><img src="cosecha-auswahl.jpg" data-de="Figurenauswahl: Morgo und Calaquín" data-es="Selección de personaje: Morgo y Calaquín" alt="Figurenauswahl: Morgo und Calaquín" loading="lazy" decoding="async"></button><button type="button" class="s3" data-de="Opening" data-es="Intro"><img src="cosecha-intro.jpg" data-de="Opening" data-es="Intro" alt="Opening" loading="lazy" decoding="async"></button><button type="button" class="s3" data-de="Weltkarte: Friedhofsinsel" data-es="Mapa del mundo: isla del cementerio"><img src="insel-1.jpg" data-de="Weltkarte: Friedhofsinsel" data-es="Mapa del mundo: isla del cementerio" alt="Weltkarte: Friedhofsinsel" loading="lazy" decoding="async"></button><button type="button" class="s2" data-de="Endgegner Tehckull" data-es="Jefe final Tehckull"><img src="boss-tehckull.jpg" data-de="Endgegner Tehckull" data-es="Jefe final Tehckull" alt="Endgegner Tehckull" loading="lazy" decoding="async"></button><button type="button" class="s2" data-de="Endgegner Ramsés" data-es="Jefe final Ramsés"><img src="boss-ramses.jpg" data-de="Endgegner Ramsés" data-es="Jefe final Ramsés" alt="Endgegner Ramsés" loading="lazy" decoding="async"></button><button type="button" class="s2" data-de="Endgegner Ratkill" data-es="Jefe final Ratkill"><img src="boss-ratkill.jpg" data-de="Endgegner Ratkill" data-es="Jefe final Ratkill" alt="Endgegner Ratkill" loading="lazy" decoding="async"></button></div></div></section>
+<section class="ch" id="cokdi-und-bob" style="--cb:#1b5c68;--ci:#f1fbf5;--ca:#ffd35c"><div class="wrap grid"><div class="side"><p class="no"><b>09</b> / 10 · <span lang="de">Kinderbuch · Konzept</span><span lang="es">Libro infantil · Concepto</span></p><h2><span lang="de">Die Abenteuer von Cokdi und Bob</span><span lang="es">Las aventuras de Cokdi y Bob</span></h2><p class="meta"><span lang="de">Kinderbuch · eigenes Konzept · Bilder mit KI</span><span lang="es">Libro infantil · concepto propio · imágenes con IA</span></p><p class="lead"><span lang="de">Cokdi, ein Entdecker-Krokodil mit Strohhut, und Bob, ein fröhlicher Frosch, reisen durch Sümpfe, über schwebende Inseln und auf den Meeresgrund.</span><span lang="es">Cokdi, un cocodrilo explorador con sombrero de paja, y Bob, una rana alegre, viajan por pantanos, islas flotantes y el fondo del mar.</span></p><ul><li><span lang="de">Konzept, Geschichte, Figuren und Namen stammen von mir. Die KI hat nur die Bilder nach meinen Vorgaben erzeugt.</span><span lang="es">El concepto, la historia, los personajes y los nombres son míos. La IA solo generó las imágenes según mis indicaciones.</span></li><li><span lang="de">Herausforderung: die Figuren in allen Szenen gleich aussehen zu lassen.</span><span lang="es">Reto: que los personajes se vean iguales en todas las escenas.</span></li></ul><a class="next" href="#mi-taller-de-tejido"><span lang="de">Nächstes Projekt: <b>Mi Taller de Tejido ↓</b></span><span lang="es">Siguiente proyecto: <b>Mi Taller de Tejido ↓</b></span></a></div><div class="gal"><button type="button" class="s6" data-de="Cokdi und Bob unter Wasser" data-es="Cokdi y Bob bajo el agua"><img src="cuento-mar.jpg" data-de="Cokdi und Bob unter Wasser" data-es="Cokdi y Bob bajo el agua" alt="Cokdi und Bob unter Wasser" loading="lazy" decoding="async"></button><button type="button" class="s3" data-de="Cover" data-es="Portada"><img src="cuento-portada.jpg" data-de="Cover" data-es="Portada" alt="Cover" loading="lazy" decoding="async"></button><button type="button" class="s3" data-de="Vor den schwebenden Inseln" data-es="Ante las islas flotantes"><img src="cuento-arcoiris.jpg" data-de="Vor den schwebenden Inseln" data-es="Ante las islas flotantes" alt="Vor den schwebenden Inseln" loading="lazy" decoding="async"></button></div></div></section>
+<section class="ch" id="mi-taller-de-tejido" style="--cb:#faf7ef;--ci:#1d3557;--ca:#c0513a"><div class="wrap grid"><div class="side"><p class="no"><b>10</b> / 10 · <span lang="de">App · Barrierefreiheit</span><span lang="es">App · Accesibilidad</span></p><h2><span lang="de">Mi Taller de Tejido</span><span lang="es">Mi Taller de Tejido</span></h2><p class="meta"><span lang="de">KI-App · Barrierefreiheit · 2026</span><span lang="es">App con IA · Accesibilidad · 2026</span></p><p class="lead"><span lang="de">Eine App für meine Mutter und Menschen zwischen 50 und 70: Gemini erstellt Anleitungen für Amigurumis, Pullover, Babybodys, Mützen und Socken.</span><span lang="es">Una app para mi madre y para personas de entre 50 y 70 años: Gemini crea patrones de amigurumis, jerséis, bodies de bebé, gorros y calcetines.</span></p><ul><li><span lang="de">Große Schrift, wenige Schritte und sanfte Farben.</span><span lang="es">Letra grande, pocos pasos y colores suaves.</span></li><li><span lang="de">„Strickmodus“: eine Runde pro Bildschirm mit großen Tasten.</span><span lang="es">«Modo tejido»: una vuelta por pantalla con botones grandes.</span></li></ul><p class="status"><span lang="de">Läuft mit Login und Synchronisierung</span><span lang="es">Funciona con inicio de sesión y sincronización</span></p><a class="next" href="#ueber-mich"><span lang="de">Weiter zu <b>Über mich ↓</b></span><span lang="es">Seguir con <b>Sobre mí ↓</b></span></a></div><div class="gal"><button type="button" class="s3" data-de="Logo der App" data-es="Logotipo de la app"><img src="taller-logo.jpg" data-de="Logo der App" data-es="Logotipo de la app" alt="Logo der App" loading="lazy" decoding="async"></button><button type="button" class="s3" data-de="Schritt 1: Was möchtest du stricken?" data-es="Paso 1: ¿Qué quieres tejer?"><img src="taller-tipo.png" data-de="Schritt 1: Was möchtest du stricken?" data-es="Paso 1: ¿Qué quieres tejer?" alt="Schritt 1: Was möchtest du stricken?" loading="lazy" decoding="async"></button><button type="button" class="s6" data-de="Startseite: weitermachen, neues Muster oder Muster aus einem Foto" data-es="Inicio: continuar, crear un patrón nuevo o desde una foto"><img src="taller-inicio.png" data-de="Startseite: weitermachen, neues Muster oder Muster aus einem Foto" data-es="Inicio: continuar, crear un patrón nuevo o desde una foto" alt="Startseite: weitermachen, neues Muster oder Muster aus einem Foto" loading="lazy" decoding="async"></button><button type="button" class="s3" data-de="Meine gespeicherten Muster" data-es="Mis patrones guardados"><img src="taller-patrones.png" data-de="Meine gespeicherten Muster" data-es="Mis patrones guardados" alt="Meine gespeicherten Muster" loading="lazy" decoding="async"></button><button type="button" class="s3" data-de="Guide für Stricknadeln und Häkelnadeln" data-es="Guía de agujas y ganchillos"><img src="taller-guia.png" data-de="Guide für Stricknadeln und Häkelnadeln" data-es="Guía de agujas y ganchillos" alt="Guide für Stricknadeln und Häkelnadeln" loading="lazy" decoding="async"></button></div></div></section>
+<div class="pn" id="ueber-mich"><section class="about"><div class="wrap ab">
+ <div><p class="label"><span lang="de">Über mich</span><span lang="es">Sobre mí</span></p><img src="erick.jpg" alt="Erick Prieto" loading="lazy"></div>
+ <div>
+  <h2><span lang="de">Ich weiß, was ein Bild für den Kunden leisten muss.</span><span lang="es">Sé lo que una imagen tiene que lograr para el cliente.</span></h2>
+  <p><span lang="de">Ich komme aus Venezuela, habe dort Grafikdesign gelernt und in Berlin Game Design studiert. Seit 2022 arbeite ich in Fotostudios: erst als Bildbearbeiter mit rund 700 Bildern pro Woche, dann als Fotograf und zuletzt auch als Studioleiter mit einem Team von fünf.</span><span lang="es">Soy de Venezuela, estudié diseño gráfico allí y game design en Berlín. Desde 2022 trabajo en estudios fotográficos: primero como retocador, con unas 700 imágenes por semana; después como fotógrafo y, por último, también como jefe de estudio con un equipo de cinco personas.</span></p>
+  <p><span lang="de">Daneben gestalte ich Marken, Magazine und Plakate, zeichne meine Figuren selbst und baue Werkzeuge wie Post Studio, die ich im Alltag mit Kunden einsetze. Im Master Grafikdesign und Motion Graphics (Master.D) vertiefe ich das gerade.</span><span lang="es">Además diseño marcas, revistas y carteles, dibujo mis propios personajes y construyo herramientas como Post Studio, que uso a diario con clientes. Ahora lo profundizo en el máster de Diseño Gráfico y Motion Graphics (Master.D).</span></p>
+ </div>
+</div></section>
+
+<section class="cvs" id="lebenslauf"><div class="wrap">
+ <p class="label"><span lang="de">Lebenslauf</span><span lang="es">Currículum</span></p>
+ <h2><span lang="de">Erfahrung</span><span lang="es">Experiencia</span></h2>
+ <div class="cv">
+  <div class="row"><span class="d"><span lang="de">seit 11/2026</span><span lang="es">desde 11/2026</span></span><div><h3><span lang="de">Fotograf · Studioline, Berlin</span><span lang="es">Fotógrafo · Studioline, Berlín</span></h3></div></div>
+  <div class="row"><span class="d">02/2023 – 08/2026</span><div><h3><span lang="de">Studioleiter und Fotograf · PicturePeople, Berlin</span><span lang="es">Jefe de estudio y fotógrafo · PicturePeople, Berlín</span></h3><p><span lang="de">Studioleitung ab 07/2025, Team von 5 Personen, Verkauf 15 % über Umsatzziel</span><span lang="es">Jefe de estudio desde 07/2025, equipo de 5 personas, ventas un 15 % por encima del objetivo</span></p></div></div>
+  <div class="row"><span class="d">2022 – 01/2023</span><div><h3><span lang="de">Fotograf und Bildbearbeiter · Studioline, Berlin</span><span lang="es">Fotógrafo y retocador · Studioline, Berlín</span></h3><p><span lang="de">High-End-Retusche, ca. 700 Bilder pro Woche</span><span lang="es">Retoque de alta gama, unas 700 imágenes por semana</span></p></div></div>
+  <div class="row"><span class="d">01/2020 – 06/2025</span><div><h3><span lang="de">Content Creator (Foto und Video) · Beatbox of the Month</span><span lang="es">Content creator (foto y vídeo) · Beatbox of the Month</span></h3><p><span lang="de">Freiberuflich, nebenberuflich</span><span lang="es">Autónomo, a tiempo parcial</span></p></div></div>
+ </div>
+ <h2 style="margin-top:64px"><span lang="de">Ausbildung</span><span lang="es">Formación</span></h2>
+ <div class="cv">
+  <div class="row"><span class="d">2025 – 2028</span><div><h3><span lang="de">Master Grafikdesign und Motion Graphics · Master.D, Spanien</span><span lang="es">Máster en Diseño Gráfico y Motion Graphics · Master.D, España</span></h3><p><span lang="de">laufend</span><span lang="es">en curso</span></p></div></div>
+  <div class="row"><span class="d">2017 – 2019</span><div><h3><span lang="de">Diplom Game Design · Deutsche POP Akademie, Berlin</span><span lang="es">Diploma en Game Design · Deutsche POP Akademie, Berlín</span></h3></div></div>
+  <div class="row"><span class="d">2013 – 2015</span><div><h3><span lang="de">Ausbildung Grafikdesign (Diplom) · Instituto Darias, Caracas</span><span lang="es">Formación en diseño gráfico (diploma) · Instituto Darias, Caracas</span></h3></div></div>
+ </div>
+ <div class="two">
+  <div><p class="label">Software</p><dl class="kv">
+   <dt>Photoshop, Lightroom</dt><dd><span lang="de">Experte</span><span lang="es">experto</span></dd>
+   <dt>Illustrator, InDesign</dt><dd><span lang="de">sicher</span><span lang="es">seguro</span></dd>
+   <dt>Figma, After Effects, Acrobat Pro</dt><dd><span lang="de">sicher</span><span lang="es">seguro</span></dd>
+   <dt><span lang="de">Generative KI, Gemini, Supabase, Meshy, Unity</span><span lang="es">IA generativa, Gemini, Supabase, Meshy, Unity</span></dt><dd><span lang="de">Projekte</span><span lang="es">proyectos</span></dd></dl></div>
+  <div><p class="label"><span lang="de">Sprachen</span><span lang="es">Idiomas</span></p><dl class="kv">
+   <dt><span lang="de">Spanisch</span><span lang="es">Español</span></dt><dd><span lang="de">Muttersprache</span><span lang="es">lengua materna</span></dd>
+   <dt><span lang="de">Deutsch</span><span lang="es">Alemán</span></dt><dd><span lang="de">B2 im Beruf (Zertifikat B1)</span><span lang="es">B2 en el trabajo (certificado B1)</span></dd>
+   <dt><span lang="de">Englisch</span><span lang="es">Inglés</span></dt><dd>B1</dd></dl></div>
+ </div>
+</div></section>
+
+</div><div class="pn" id="kontakt"><section class="contact"><div class="wrap">
+ <p class="label"><span lang="de">Kontakt</span><span lang="es">Contacto</span></p>
+ <h2><span lang="de">Ich suche ein Team, in dem Gestaltung, Fotografie und Technik zusammenkommen.</span><span lang="es">Busco un equipo donde se encuentren el diseño, la fotografía y la tecnología.</span></h2>
+ <div class="cl"><a href="mailto:erickprietog@gmail.com">erickprietog@gmail.com</a><button class="cp" type="button" data-c="erickprietog@gmail.com"><span lang="de">Kopieren</span><span lang="es">Copiar</span></button></div>
+ <div class="cl"><a href="tel:+4917643507592">0176 43507 592</a><button class="cp" type="button" data-c="+49 176 43507592"><span lang="de">Kopieren</span><span lang="es">Copiar</span></button></div>
+ <div class="cl"><a href="https://erick-prieto.de" target="_blank" rel="noopener">erick-prieto.de</a></div>
+</div></section></div>
+</main>
+<footer><div class="wrap"><span>Erick Prieto · <span lang="de">Berlin</span><span lang="es">Berlín</span></span><button id="top" type="button"><span lang="de">Nach oben ↑</span><span lang="es">Subir ↑</span></button></div></footer>
+
+<div id="pb" hidden><span class="pg"><button type="button" id="pbp" aria-label="Vorheriges Projekt · Proyecto anterior">‹</button><span id="pt"></span><button type="button" id="pbn" aria-label="Nächstes Projekt · Siguiente proyecto">›</button></span></div>
+<dialog id="lb" aria-label="Bildansicht · Vista de imagen"><img id="lbi" alt=""><p class="cap"><span id="lbc"></span><small id="lbk"></small></p><button id="lbx" aria-label="Schließen · Cerrar">×</button><button id="lbp" aria-label="Zurück · Anterior">‹</button><button id="lbn" aria-label="Weiter · Siguiente">›</button></dialog>
+<script>
+{
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const RM=matchMedia('(prefers-reduced-motion:reduce)').matches,root=document.documentElement;
+try{const t=localStorage.getItem('th');if(t)root.dataset.theme=t}catch(e){}
+$('#th').onclick=()=>{const dark=root.dataset.theme?root.dataset.theme==='dark':matchMedia('(prefers-color-scheme:dark)').matches;const t=dark?'light':'dark';root.dataset.theme=t;try{localStorage.setItem('th',t)}catch(e){}};
+const hd=$('header');addEventListener('scroll',()=>hd.classList.toggle('sc',scrollY>8),{passive:true});
+/* sprache */
+function setL(l){root.dataset.l=l;root.lang=l;$$('.lg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.set==l));$$('img[data-de]').forEach(i=>i.alt=i.dataset[l]);if(lb.open&&set.length)show(at)}
+$$('.lg button').forEach(b=>b.onclick=()=>setL(b.dataset.set));
+const lb=$('#lb'),lbi=$('#lbi'),lbc=$('#lbc'),lbk=$('#lbk');let set=[],at=0;
+function show(i){at=(i+set.length)%set.length;const s=set[at],c=s.cap[root.dataset.l]||s.cap.de;lbi.src=s.src;lbi.alt=c;lbc.textContent=c;lbk.textContent=set.length>1?`${at+1} / ${set.length}`:'';$('#lbp').hidden=$('#lbn').hidden=set.length<2;
+ [1,-1].forEach(d=>{if(set.length>1){const im=new Image();im.src=set[(at+d+set.length)%set.length].src}})}
+$$('.gal').forEach(g=>{const bs=$$('button',g);bs.forEach((b,i)=>b.onclick=()=>{set=bs.map(x=>({src:$('img',x).getAttribute('src'),cap:{de:x.dataset.de,es:x.dataset.es}}));show(i);try{lb.showModal()}catch(e){lb.setAttribute('open','')}})});
+$('#lbx').onclick=()=>lb.close();$('#lbp').onclick=()=>show(at-1);$('#lbn').onclick=()=>show(at+1);
+lb.addEventListener('click',e=>{if(e.target==lb)lb.close()});
+lb.addEventListener('keydown',e=>{if(e.key=='ArrowLeft')show(at-1);if(e.key=='ArrowRight')show(at+1)});
+let sx=null;lb.addEventListener('pointerdown',e=>{sx=e.clientX});lb.addEventListener('pointerup',e=>{if(sx!=null&&set.length>1){const d=e.clientX-sx;if(Math.abs(d)>60)show(at+(d<0?1:-1))}sx=null});
+$$('.cp').forEach(b=>b.onclick=async()=>{try{await navigator.clipboard.writeText(b.dataset.c)}catch(e){const t=document.createElement('textarea');t.value=b.dataset.c;document.body.appendChild(t);t.select();try{document.execCommand('copy')}catch(_){}t.remove()}const sp=$$('span',b).filter(s=>getComputedStyle(s).display!='none')[0]||b;const o=sp.textContent;sp.textContent=root.dataset.l=='es'?'Copiado ✓':'Kopiert ✓';b.classList.add('ok');setTimeout(()=>{sp.textContent=o;b.classList.remove('ok')},1600)});
+$('#top').onclick=()=>scrollTo({top:0,behavior:RM?'auto':'smooth'});
+/* ebenen (Projekte, Über mich, Kontakt) */
+const PN=new Map();$$('.ch,.pn').forEach(e=>PN.set(e.id,e));
+const order=$$('.ch').map(e=>e.id),pb=$('#pb'),pt=$('#pt');let openId=null,raf=0;
+const guard=on=>{$('.hero').inert=on};
+const hh=()=>root.style.setProperty('--hh',$('header').offsetHeight+'px');hh();addEventListener('resize',hh);
+function openP(id,push){const el=PN.get(id);if(!el)return;if(openId&&openId!==id)PN.get(openId).classList.remove('open');
+ el.classList.add('open');el.scrollTop=0;if(!openId&&push!==false){try{history.pushState({p:id},'','#'+id)}catch(e){}}else if(push!==false){try{history.replaceState({p:id},'','#'+id)}catch(e){}}
+ openId=id;guard(true);pb.hidden=false;const i=order.indexOf(id);$('#pbp').hidden=$('#pbn').hidden=pt.hidden=i<0;pt.textContent=i<0?'':`${i+1} / ${order.length}`;
+ el.setAttribute('tabindex','-1');el.focus({preventScroll:true})}
+function closeP(fromPop){if(!openId)return;PN.get(openId).classList.remove('open');openId=null;guard(false);pb.hidden=true;
+ if(!fromPop){try{history.replaceState(null,'',location.pathname+location.search)}catch(e){}}
+ if(!raf){last=performance.now();raf=requestAnimationFrame(frame)}}
+const step=d=>{const i=order.indexOf(openId);if(i>=0)openP(order[(i+d+order.length)%order.length])};
+$('#pbp').onclick=()=>step(-1);$('#pbn').onclick=()=>step(1);
+addEventListener('keydown',e=>{if(e.key=='Escape'&&openId&&!lb.open)closeP()});
+addEventListener('popstate',()=>{const h=location.hash.slice(1);if(PN.has(h))openP(h,false);else closeP(true)});
+/* filmstreifen: die Rolle entrollt sich zu einem schrägen Streifen */
+const fs=$('#fs'),ring=$('#ring'),fr=$$('.fr',ring),fl=$('#fl'),stage=$('#arbeiten'),N=fr.length;
+const tt=document.createElement('div');tt.id='tt';fs.insertBefore(tt,ring);
+const tl=fr.map(c=>{const d=document.createElement('div');d.innerHTML=$('.ck b',c).innerHTML;tt.appendChild(d);return d});
+let fw=150,fh=190,P=190,pos=0,tgt=0,prev=0,hov=-1,shown=-1,drag=null,moved=false,idle=0,t0=null,last=performance.now();
+const bend=new Array(N).fill(0);
+const e3=x=>1-Math.pow(1-x,3),cl=(x,a,b)=>Math.max(a,Math.min(b,x));
+function size(){const sh=stage.clientHeight-34,sw=stage.clientWidth;fh=cl(sh*.66,110,340);fw=Math.min(fh*.8,sw*.5);fh=fw/.8;P=fw*1.3;ring.style.setProperty('--fw',fw+'px');ring.style.setProperty('--fh',fh+'px')}
+function frame(now){if(openId){raf=0;return}const dt=Math.min(.05,(now-last)/1000||.016);last=now;if(t0==null)t0=now;
+ const u=RM?1:cl((now-t0)/2800,0,1),eg=e3(u);
+ if(!drag&&Date.now()-idle>140)tgt=Math.round(tgt);
+ tgt=cl(tgt,-.4,N-.6);
+ pos+=(tgt-pos)*Math.min(1,dt*(drag?18:7));
+ const vel=(pos-prev)/dt;prev=pos;
+ const k=fw/150;
+ fr.forEach((c,i)=>{const d=i-pos,ad=Math.abs(d);
+  const tb=RM?0:cl(-vel*14,-55,55);bend[i]+=(tb-bend[i])*Math.min(1,dt*(10-Math.min(ad,4)*1.6));
+  const e=e3(RM?1:cl(u*1.7-ad*.09,0,1)),ph=i*.9+(1-u)*5,rr=(26+i*8)*k;
+  const x=rr*Math.cos(ph)*(1-e)+d*P*e,y=rr*Math.sin(ph)*(1-e)-Math.sin(Math.PI*e)*fh*.28*(1-e*.4),
+   z=-Math.min(ad,4)*30*e,rz=(ph*57.3+90)*(1-e),s=(.28+.72*e)*(i===hov&&e>.98?1.05:1);
+  c.style.transform=`translate(-50%,-50%) translate3d(${x.toFixed(1)}px,${y.toFixed(1)}px,${z}px) rotateZ(${rz.toFixed(1)}deg) rotateY(${(bend[i]*e-d*2*e).toFixed(1)}deg) scale(${s.toFixed(3)})`;
+  c.style.visibility=ad>4.5&&e>.98?'hidden':'visible'});
+ tl.forEach((t,i)=>{const d=i-pos,ad=Math.abs(d),o=ad<1?1-ad*.9:Math.max(0,.1-(ad-1)*.04);
+  t.style.opacity=(o*eg).toFixed(3);t.style.transform=`translateY(${(d*.95-.5).toFixed(3)}em)`});
+ const sh=hov>=0?hov:Math.round(cl(pos,0,N-1));if(sh!==shown){shown=sh;fl.innerHTML=$('.ck',fr[sh]).innerHTML;dd.forEach((b,j)=>b.classList.toggle('on',j===sh))}
+ raf=requestAnimationFrame(frame)}
+fr.forEach((c,i)=>{c.draggable=false;$$('img',c).forEach(m=>m.draggable=false);
+ c.addEventListener('pointerenter',()=>hov=i);c.addEventListener('pointerleave',()=>hov=-1);c.addEventListener('focus',()=>hov=i);c.addEventListener('blur',()=>hov=-1)});
+fs.addEventListener('pointerdown',e=>{drag={x:e.clientX,t:tgt,lx:e.clientX,lt:e.timeStamp,v:0};moved=false;fs.classList.add('dr')});
+addEventListener('pointermove',e=>{if(!drag)return;const dx=e.clientX-drag.x;if(Math.abs(dx)>6)moved=true;tgt=drag.t-dx/P;idle=Date.now();drag.v=(e.clientX-drag.lx)/(Math.max(1,e.timeStamp-drag.lt)/1000);drag.lx=e.clientX;drag.lt=e.timeStamp});
+const up=()=>{if(drag){tgt-=drag.v/P*.22;idle=Date.now();drag=null;fs.classList.remove('dr');setTimeout(()=>moved=false,0)}};addEventListener('pointerup',up);addEventListener('pointercancel',up);
+fs.addEventListener('wheel',e=>{e.preventDefault();tgt+=(Math.abs(e.deltaX)>Math.abs(e.deltaY)?e.deltaX:e.deltaY)/240;idle=Date.now()},{passive:false});
+fs.addEventListener('keydown',e=>{if(e.key=='ArrowRight'){e.preventDefault();tgt=Math.round(tgt)+1;idle=Date.now()}if(e.key=='ArrowLeft'){e.preventDefault();tgt=Math.round(tgt)-1;idle=Date.now()}});
+let touched=false;
+const touch=()=>{touched=true};
+['pointerdown','wheel','keydown'].forEach(ev=>fs.addEventListener(ev,touch,{passive:true}));
+const dts=$('#dts'),dd=fr.map((c,i)=>{const b=document.createElement('button');b.type='button';b.setAttribute('aria-label',String(i+1));b.onclick=()=>{touch();tgt=i;idle=Date.now()};dts.appendChild(b);return b});
+if(!RM){
+ const nudge=n=>{if(touched||openId||n>3)return;idle=Date.now()+700;tgt=.55;setTimeout(()=>{if(touched)return;tgt=0;idle=Date.now()+300;setTimeout(()=>nudge(n+1),1100)},650)};
+ setTimeout(()=>nudge(1),3400)}
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a)return;if(a.classList.contains('fr')&&moved){e.preventDefault();return}
+ const id=a.getAttribute('href').slice(1);if(PN.has(id)){e.preventDefault();openP(id)}else if(id=='arbeiten'){e.preventDefault();closeP()}});
+if('ResizeObserver' in window)new ResizeObserver(size).observe(stage);addEventListener('resize',size);size();
+raf=requestAnimationFrame(frame);
+setL(root.dataset.l);
+if(PN.has(location.hash.slice(1)))openP(location.hash.slice(1),false);
+}
+</script>
+</body>
+</html>
